@@ -2,7 +2,7 @@
 :root {
     --font-body: "Go", verdana, sans-serif;
     --font-mono: "Go Mono", monospace;
-    --page-width: 720px;
+    --page-width: 720px; /* if changed, also update in the @media query, since var() can't be used there */
     --color-page-background: #01242e;
     --color-heading: #eee;
     --color-body: #ddd;
@@ -109,6 +109,7 @@ footer {
 .badges {
     display: flex;
     gap: 10px;
+    flex-wrap: wrap;
 }
 
 .badges img {
@@ -242,4 +243,41 @@ time {
 
 .post-time {
     opacity: .5;
+}
+
+@media screen and (max-width: 720px) {
+    body {
+        margin: 0;
+    }
+
+    .dots {
+        margin: 0;
+    }
+
+    .dots::before {
+        display: none;
+    }
+
+	.post-item {
+	    display: block;
+
+		& time {
+		padding-left: .5rem;
+		}
+
+	    & time::before {
+			content: "("
+		}
+
+		& time::after {
+    		content: ")"
+		}
+	}
+}
+
+@media screen and (max-width: 500px) {
+    header {
+        flex-direction: column;
+        align-items: inherit;
+    }
 }
