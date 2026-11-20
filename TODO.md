@@ -9,6 +9,6 @@ Keeping track of planned additions and changes here
 
 ## Blog
 
-- [ ] Import old blog posts
-- [ ] Automatically generate post list on /blog/ page
+- [x] Import old blog posts
+- [x] Automatically generate post list on /blog/ page
 - [ ] RSS/Atom feed template
