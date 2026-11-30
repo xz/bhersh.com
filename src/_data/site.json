@@ -10,6 +10,7 @@
         { "text": "Pride flag", "url": null, "src": "pride.png" },
         { "text": "Kagi search engine", "url": "https://kagi.com", "src": "kagi.png" },
         { "text": "Fedora Linux", "url": "https://fedoraproject.org", "src": "fedora.png" },
-        { "text": "uBlock Origin", "url": "https://github.com/gorhill/uBlock", "src": "ublock-origin.png" }
+        { "text": "uBlock Origin", "url": "https://github.com/gorhill/uBlock", "src": "ublock-origin.png" },
+        { "text": "Gram Editor", "url": "https://gram-editor.com/", "src": "gram.png" }
     ]
 }
