@@ -153,7 +153,6 @@ blockquote {
     padding: 5px;
     padding-left: 10px;
     margin-left: 4px;
-    font-style: italic;
 
     & p:last-child {
         margin-bottom: 0;
